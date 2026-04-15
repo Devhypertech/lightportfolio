@@ -1,3 +1,5 @@
+# lightportfolio
+
 # 🎨 Prashant Koirala Web Development Portfolio - Complete Documentation
 
 Welcome to the comprehensive documentation for Prashant Koirala's Portfolio - a cutting-edge, award-worthy web development portfolio that showcases the intersection of stunning design and robust development. This project represents a masterclass in modern web development, featuring seamless animations, responsive design, and an immersive user experience that draws inspiration from Awwwards-winning websites.
@@ -346,10 +348,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### Project Author
 **Prashant Koirala**
 - Portfolio: [prashantkoirala.info.np](https://prashantkoirala.info.np)
-- Email: prashantkoirala465@gmail.com
+- Email: digitized1sajjad@gmail.com
 - GitHub: [@prashantkoirala465](https://github.com/prashantkoirala465)
 - LinkedIn: [Prashant Koirala](https://linkedin.com/in/prashantkoirala)
-- Twitter: [@arkynox_](https://twitter.com/arkynox_)
+- WhatsApp: [03357597718](https://wa.me/923357597718)
 
 ### Support Channels
 - **Issues**: [GitHub Issues](https://github.com/prashantkoirala465/portfolio/issues)
